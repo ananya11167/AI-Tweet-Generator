@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>AI Tweet Studio</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="topbar">
+        <div class="brand">
+            <span class="brand-mark">𝕏</span>
+            <span>Tweet Studio</span>
+        </div>
+
+        <span class="status">
+            <span class="status-dot"></span>
+            AI WRITER
+        </span>
+    </header>
+
+    <main class="workspace">
+
+        <section class="intro">
+            <span class="eyebrow">SOCIAL WRITING LAB</span>
+
+            <h1>
+                Say something
+                <span>worth reading.</span>
+            </h1>
+
+            <p>
+                Turn an idea into a sharp, engaging post for X.
+                Choose your voice. We'll handle the words.
+            </p>
+        </section>
+
+        <section class="studio">
+
+            <div class="controls">
+
+                <div class="field">
+                    <label for="topic">What's the idea?</label>
+
+                    <textarea
+                        id="topic"
+                        placeholder="e.g. Why learning AI is important for students..."
+                    ></textarea>
+                </div>
+
+                <div class="field">
+                    <label for="audience">Who are you talking to?</label>
+
+                    <input
+                        type="text"
+                        id="audience"
+                        placeholder="e.g. Students, developers, creators"
+                    >
+                </div>
+
+                <div class="field">
+                    <label for="tone">Voice</label>
+
+                    <select id="tone">
+                        <option value="">Choose a tone</option>
+                        <option>Bold</option>
+                        <option>Professional</option>
+                        <option>Funny</option>
+                        <option>Inspirational</option>
+                        <option>Thought-provoking</option>
+                        <option>Casual</option>
+                    </select>
+                </div>
+
+                <div class="field">
+                    <label for="style">Format</label>
+
+                    <select id="style">
+                        <option value="">Choose a style</option>
+                        <option>One-liner</option>
+                        <option>Storytelling</option>
+                        <option>Educational</option>
+                        <option>Hot Take</option>
+                        <option>Question</option>
+                        <option>Thread Starter</option>
+                    </select>
+                </div>
+
+                <button id="generateBtn">
+                    Generate Tweet
+                    <span>→</span>
+                </button>
+
+            </div>
+
+            <div class="preview">
+
+                <div class="preview-header">
+                    <span>LIVE PREVIEW</span>
+                    <span id="characterCount">0 / 280</span>
+                </div>
+
+                <div class="tweet-card">
+
+                    <div class="tweet-user">
+
+                        <div class="avatar">
+                            T
+                        </div>
+
+                        <div>
+                            <strong>Your Tweet</strong>
+                            <span>@yourhandle</span>
+                        </div>
+
+                        <span class="x-icon">𝕏</span>
+
+                    </div>
+
+                    <div id="result" class="tweet-content">
+                        <span class="placeholder">
+                            Your generated tweet will appear here...
+                        </span>
+                    </div>
+
+                    <div class="tweet-actions">
+                        <span>♡</span>
+                        <span>↻</span>
+                        <span>⌁</span>
+                        <span>↗</span>
+                    </div>
+
+                </div>
+
+                <div class="actions">
+
+                    <button id="copyBtn" class="secondary" style="display:none;">
+                        Copy
+                    </button>
+
+                    <button id="againBtn" class="secondary" style="display:none;">
+                        Regenerate
+                    </button>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer>
+        Built with AI · Tweet Studio
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
